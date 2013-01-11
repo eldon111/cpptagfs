@@ -14,17 +14,10 @@ class TagIndex {
 
 public:
 	Tag & addTag(std::string tagName) {
-		//Tag t (tagName);
-		//tags.insert(tagName, t);
-		//tags[tagName] = t;
-		//tags.insert ( pair<char *, Tag>(tagName, Tag (tagName)) );
 		return addTag(tagName, false);
 	}
 
 	Tag & addTag(std::string tagName, bool isFile) {
-		//Tag t (tagName, isFile);
-		//tags.put(tag, t);
-		//tags[tagName] = t;
 		tags.insert ( std::pair<std::string, Tag>(tagName, Tag (tagName, isFile)) );
 		return (*tags.find(tagName)).second;
 	}
@@ -45,7 +38,6 @@ public:
 	}
 
 	Tag & getTag(std::string tagName) {
-		//return (*tags.find(tagName)).second;
 		return tags.at(tagName);
 	}
 

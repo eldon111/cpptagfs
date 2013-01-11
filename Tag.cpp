@@ -13,8 +13,6 @@ class Tag {
 	
 public:	
 	Tag(std::string name, bool isFile) {
-		//this->name = new char[strlen(name) + 1];
-		//strcpy(name, this->name);
 		this->name = name;
 		this->is_File = isFile;
 	}
